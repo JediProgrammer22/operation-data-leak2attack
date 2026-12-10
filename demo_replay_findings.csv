@@ -1,0 +1,32 @@
+Tag Name,Date/Time,Artifact Type,Data Source,Source File,Comment
+removable_collect,2015-03-23 18:39:10,USB Device Attached,PC,USBSTOR\Disk&Ven_SanDisk&Prod_Cruzer_Fit (Authorized USB),REPLAY: RM#1 plugged in
+removable_collect,2015-03-23 18:39:40,Recent Documents (LNK),PC,E:\secret\(file).docx.lnk,REPLAY: opened from E:
+ext_masquerade,2015-03-23 18:41:05,Shell Bags,PC,Desktop renamed files,REPLAY: extension changed
+ext_masquerade,2015-03-23 18:41:20,File Signature Mismatch,PC,Desktop\(file).jpg is a .docx,REPLAY
+share_collect,2015-03-23 20:28:30,Shell Bags,PC,\\10.11.11.128\secured_drive,REPLAY: V: browsed
+share_collect,2015-03-23 20:29:00,Recent Documents (LNK),PC,V:\Secret Project Data\(file).xlsx.lnk,REPLAY
+rename_masquerade,2015-03-23 20:30:40,Jump Lists,PC,renamed copy on Desktop,REPLAY
+cloud_exfil,2015-03-23 20:32:10,Google Drive sync_log,PC,sync_log.log upload entries,REPLAY
+cloud_exfil,2015-03-23 20:32:30,Web History,PC,drive.google.com share link,REPLAY
+cloud_exfil,2015-03-23 20:39:00,Email Messages,PC,outlook.ost: sharing link sent,REPLAY
+removable_collect,2015-03-24 13:40:00,Recent Documents (LNK),PC,E:\design\(file).pptx.lnk,REPLAY
+share_collect,2015-03-24 13:49:30,Recent Documents (LNK),PC,V:\Secret Project Data\pricing.lnk,REPLAY
+share_collect,2015-03-24 13:49:30,Recent Documents (LNK),PC,V:\Secret Project Data\pricing.lnk,REPLAY duplicate export row
+share_collect,2015-03-24 13:50:00,Shell Bags,PC,\\10.11.11.128\secured_drive\Secret Project Data,REPLAY
+staging,2015-03-24 13:50:20,Shell Bags,PC,Desktop\S data project folder,REPLAY: only one source
+rename_masquerade,2015-03-24 13:55:00,Deleted File (USB #2),RM#2,harmless names in 5 project folders,REPLAY
+rename_masquerade,2015-03-24 13:56:00,Shell Bags,PC,Desktop\S data renamed,REPLAY
+usb_exfil,2015-03-24 13:58:00,USB Device Attached,PC,USBSTOR\Disk&Ven_SanDisk (IAMAN $_@),REPLAY: RM#2 plugged in
+usb_exfil,2015-03-24 14:01:00,Deleted File (USB #2),RM#2,17 deleted files under $OrphanFiles,REPLAY
+usb_exfil,2015-03-24 14:01:30,Recent Documents (LNK),PC,F:\(project folder).lnk,REPLAY
+file_wipe,2015-03-24 14:07:00,Recycle Bin,PC,no $I entries for deleted originals (Shift+Delete),REPLAY
+file_wipe,2015-03-24 14:07:10,Deleted File (PC),PC,Desktop\S data originals in unallocated MFT,REPLAY
+cloud_exfil,2015-03-24 17:10:00,Web History,PC,search: how to upload large files to google drive,REPLAY: browsing only (false positive)
+cd_exfil,2015-03-24 20:44:00,IMAPI CD burn staging,PC,AppData\Local\Microsoft\Windows\Burn\Burn,REPLAY
+cd_exfil,2015-03-24 20:44:30,Recent Documents (LNK),PC,D:\ (CD-R) .lnk,REPLAY
+cd_exfil,2015-03-24 20:58:00,Deleted File (CD-R),RM#3,renamed confidential files + decoy images,REPLAY
+file_wipe,2015-03-24 21:03:00,File System Metadata,RM#2,FAT32 quick format at sector 128,REPLAY
+file_wipe,2015-03-24 21:03:10,USB Device Attached,PC,RM#2 last removal,REPLAY
+mail_delete,2015-03-25 15:00:00,Email Messages,PC,outlook.ost Deleted Items (4 left),REPLAY: only one source
+file_wipe,2015-03-25 15:14:00,Prefetch,PC,ERASERL.EXE-*.pf,REPLAY
+file_wipe,2015-03-25 15:15:00,Recycle Bin,PC,Recycle Bin emptied,REPLAY

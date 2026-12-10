@@ -1,0 +1,18 @@
+event_id,local_time,attack_id,description
+GT01,2015-03-23 14:39,T1025,Confidential files copied from RM#1 (Authorized USB) to PC desktop
+GT02,2015-03-23 14:41,T1036.008,File names and extensions changed to disguise copied files
+GT03,2015-03-23 16:29,T1039,Two confidential files copied from \\10.11.11.128\secured_drive (V:)
+GT04,2015-03-23 16:30,T1036.005,Files renamed before cloud upload
+GT05,2015-03-23 16:32,T1567.002,Files uploaded to personal Google Drive and shared
+GT06,2015-03-23 16:42,T1070.004,Uploaded files deleted from Google Drive
+GT07,2015-03-24 09:40,T1025,Design and proposal files copied from RM#1 to PC
+GT08,2015-03-24 09:50,T1039,About 19 confidential files copied from network drive
+GT09,2015-03-24 09:50,T1074.001,Project folder staged on PC before transfer
+GT10,2015-03-24 09:56,T1036.005,About 20 project files renamed
+GT11,2015-03-24 10:02,T1052.001,Project folder copied to RM#2 and verified
+GT12,2015-03-24 10:07,T1070.004,Originals deleted from PC with Shift+Delete
+GT13,2015-03-24 16:44,T1052,Confidential files burned to CD-R (mastered)
+GT14,2015-03-24 16:58,T1052,Second CD-R burned with renamed files and decoy images (RM#3)
+GT15,2015-03-24 17:03,T1070.004,RM#2 quick-formatted to remove copied files
+GT16,2015-03-25 11:00,T1070.008,About nine emails deleted
+GT17,2015-03-25 11:15,T1070.004,Temp folder wiped with Eraser and Recycle Bin emptied

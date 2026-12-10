@@ -1,0 +1,16 @@
+{
+  "_comment": "Analyst tag -> MITRE ATT&CK Enterprise technique. Add a tag here; no code change needed.",
+  "_attack_version": "ATT&CK Enterprise v16",
+  "tags": {
+    "removable_collect":  {"id": "T1025",     "name": "Data from Removable Media",          "tactic": "collection"},
+    "share_collect":      {"id": "T1039",     "name": "Data from Network Shared Drive",     "tactic": "collection"},
+    "staging":            {"id": "T1074.001", "name": "Data Staged: Local Data Staging",     "tactic": "collection"},
+    "rename_masquerade":  {"id": "T1036.005", "name": "Masquerading: Match Legitimate Name or Location", "tactic": "defense-evasion"},
+    "ext_masquerade":     {"id": "T1036.008", "name": "Masquerading: Masquerade File Type",  "tactic": "defense-evasion"},
+    "cloud_exfil":        {"id": "T1567.002", "name": "Exfiltration to Cloud Storage",      "tactic": "exfiltration"},
+    "usb_exfil":          {"id": "T1052.001", "name": "Exfiltration over USB",              "tactic": "exfiltration"},
+    "cd_exfil":           {"id": "T1052",     "name": "Exfiltration Over Physical Medium",  "tactic": "exfiltration"},
+    "file_wipe":          {"id": "T1070.004", "name": "Indicator Removal: File Deletion",   "tactic": "defense-evasion"},
+    "mail_delete":        {"id": "T1070.008", "name": "Indicator Removal: Clear Mailbox Data", "tactic": "defense-evasion"}
+  }
+}
